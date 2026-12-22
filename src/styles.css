@@ -21,3 +21,10 @@
 @media(max-width:700px){.topbar{height:58px;padding:0 15px}.content{padding:20px 15px 35px}.welcome{padding:21px 18px}.welcome-art{width:105px;height:93px;font-size:9px}.stats{gap:8px;margin:14px 0 22px}.stat-card{padding:12px 9px}.stat-card strong{font-size:17px}.stat-card small{font-size:9px}.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.subject-list{grid-template-columns:1fr}.page-title{align-items:flex-start;flex-direction:column}.page-title>.primary-button{width:100%}.bottom-nav{justify-content:flex-start}.bottom-nav button{flex:1}.bottom-nav button span{white-space:nowrap}.focus-panel{padding:22px 12px}}
 @media(max-width:370px){.offline{display:none}.welcome-art{display:none}.stats{grid-template-columns:1fr 1fr}.stat-card:last-child{grid-column:1/-1}.bottom-nav button{min-width:43px;font-size:8px}}
 @media(prefers-reduced-motion:no-preference){button,.panel,.subject-tile{transition:background .16s ease,border-color .16s ease,transform .16s ease}.subject-tile:active,button:active{transform:scale(.987)}}
+/* Daily goal and spaced-review controls */
+.daily-overview{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 22px;flex-wrap:wrap}
+.daily-overview .progress-item{flex:1;min-width:150px}
+.daily-overview .meter{margin:8px 0 4px}
+.review-switch{margin-bottom:16px}
+.review-ratings{display:grid;gap:8px;margin:14px 0}
+.review-ratings small{color:var(--muted)}
